@@ -5,7 +5,8 @@ if(orders.length===0){
     <div class="text-center mt-5">
     <h4>No orders found!</h4>
     <p>You haven't placed any orders yet.</p>
-    <a href="product.html" class="btn btn-primary">Start Shopping</a></div>
+    // <a href="product.html" class="btn btn-primary">Start Shopping</a>
+    </div>
     `;
     
 }

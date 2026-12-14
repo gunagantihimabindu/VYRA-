@@ -20,8 +20,8 @@
     </nav>
 
     <div class="container mt-3">
-        <h4 class="text-center"><i class="bi bi-person-fill me-2 text-primary"></i>My Account</h4>
-        <hr class="border-primary border-2 text-center w-50 mx-auto opacity-100">
+        <h4 class="text-center" style="color:rgb(159, 109, 59);">My Account</h4>
+        <hr class="border-primary border-2 text-center w-50 mx-auto opacity-100" >
         <div class="card shadow mx-auto" style="max-width: 500px;">
             <div class="text-center">
                 <img src="https://via.placeholder.com/120" id="profileImage" class="rounded-circle" width="120" height="120" style="object-fit: cover;" alt="">
@@ -36,17 +36,17 @@
 
             <div class="profile-detail">
                 <div class="detail-icon">
-                    <i class="bi bi-person-fill"></i>
+                    <i class="bi bi-person text-dark"></i>
                 </div>
                 <div class="detail-info">
-                    <label for="">Full Name</label>
+                    <label for=""><small>Full Name</small></label>
                     <input type="text" id="profileName" readonly>
                 </div>
             </div>
 
             <div class="profile-detail">
                 <div class="detail-icon">
-                    <i class="bi bi-envelope-fill"></i>
+                    <i class="bi bi-envelope text-dark"></i>
                 </div>
                 <div class="detail-info">
                     <label for="">Email Address</label>
@@ -56,7 +56,7 @@
 
             <div class="profile-detail">
                 <div class="detail-icon">
-                    <i class="bi bi-telephone-fill"></i>
+                    <i class="bi bi-telephone text-dark"></i>
                 </div>
                 <div class="detail-info">
                     <label for="" >Phone Number</label>
@@ -68,7 +68,7 @@
 
             <div class="profile-detail">
                 <div class="detail-icon">
-                    <i class="bi bi-calendar-check"></i>
+                    <i class="bi bi-calendar-check text-dark"></i>
                 </div>
                 <div class="detail-info">
                     <label for="">Account Created on</label>
@@ -77,7 +77,7 @@
             </div>
 
             <div class="text-center mt-3">
-                <button class="btn btn-primary mb-2 w-75" id="editProfile"><i class="bi bi-pencil"></i> Edit Profile</button>
+                <button class="btn btn-outline-success mb-2 w-75" id="editProfile"><i class="bi bi-pencil"></i> Edit Profile</button>
             </div>
         </div>
 
@@ -87,15 +87,15 @@
             <form action="" id="changePasswordForm">
                 <div class="mb-3">
                     <label for="" class="form-label">Current Password</label>
-                    <input type="password" class="form-control login" id="currentPassword" placeholder="Enter Current Password" required>
+                    <input type="password" class="form-control pwdborder login" id="currentPassword" placeholder="Enter Current Password" required>
                 </div>
                 <div class="mb-3">
                     <label for="" class="form-label">New Password</label>
-                    <input type="password" class="form-control login" id="newPassword" placeholder="Enter New Password" required>
+                    <input type="password" class="form-control pwdborder login" id="newPassword" placeholder="Enter New Password" required>
                 </div>
                 <div class="mb-3">
                     <label for="" class="form-label">Confirm New Password</label>
-                    <input type="password" class="form-control login" id="confirmNewPassword" placeholder="Confirm New Password" required>
+                    <input type="password" class="form-control pwdborder login" id="confirmNewPassword" placeholder="Confirm New Password" required>
                 </div>
                 <button type="submit" class="btn btn-primary w-100 mb-3">Update Password</button>
             </form>
