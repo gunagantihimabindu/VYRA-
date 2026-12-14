@@ -1,11 +1,10 @@
-# Vyra - Buy & Sell Anything
 
 ## Home Page
-![Home Page](frontend/outputs/Welcome.png)
+![Home Page](outputs/Welcome.png)
 
 ## Products Page
-![Products Page](frontend/outputs/products.png)
+![Products Page](outputs/products.png)
 
 ## Cart Page
-![Cart Page](frontend/outputs/cart.png)
+![Cart Page](outputs/cart.png)
 
