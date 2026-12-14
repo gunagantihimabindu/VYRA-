@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Products</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-light">
+        <div class="container">
+            <a class="nav-link" href="index.html"><i class="bi bi-arrow-left "></i></a> 
+            <div class="navbar-nav ms-auto flex-row align-items-center gap-3"> 
+        <div class="nav-search">
+            <button type="button" id="searchToggle" class="search-icon">
+                <i class="bi bi-search"></i>
+            </button>
+                <input id="searchProducts" type="text" class="form-control Search1">
+        </div>
+                <a class="nav-link" href="wishlist.html"><img src="images/heart.png" style="height:20px;width:20px;" alt=""></a>
+                <a class="nav-link" href="cart.html"><img src="images/bagcart.png" style="height:20px;width:20px;" alt=""> <sup id="cartCount" class="badge bg-danger text-white supp">0</sup> </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-2">
+        <h1 class="text-center mb-3" style="color: rgb(159, 109, 59)";>Our products</h1>
+         <!-- Category Box -->
+          <div class="filter-row">
+          <div class="row mb-4">
+            <div class="col-md-4 ms-auto">
+                    <select id="filterCategory" class="form-select filter" name="">
+                        <option value="all">Categories</option>
+                        <option value="mobiles">Mobiles</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="furniture">Furniture</option>
+                        <option value="fashion">Fashion</option>
+                    </select>
+            </div>
+          </div>
+
+         <!-- Sort products -->
+          <div class="row mb-4">
+            <div class="col-md-4 ms-auto">
+                <select class="form-select filter" name="" id="sortPrice">
+                    <option value="">Sort by Price</option>
+                    <option value="low">Price:Low to High</option>
+                    <option value="high">Price:High to Low</option>
+                </select>
+            </div>
+          </div>
+          </div>
+         <div id="newProductsContainer" class="row g-4">
+            <!-- product1 -->
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="mobiles" data-price="15999">
+                    <img class="card-img-top" src="images/Oppo.jpg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Redmi phone</h5>
+                        <p class="card-text">Powerful smartphone with a high-quality camera and long-lasting battery.</p>
+                        <h5>₹15,999</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <!-- product2 -->
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="5000000">
+                    <img class="card-img-top" src="images/bmw.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+
+                    <div class="card-body">
+                        <h5 class="card-title">BMW</h5>
+                        <p class="card-text">Luxury car with powerful performance, stylish design, and advanced technology.</p>
+                        <h5>₹5000000</h5>
+                        <button class="btn btn-primary w-100 mb-2"  onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="fashion" data-price="999">
+                    <img class="card-img-top" src="images/bag.jpg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Watch</h5>
+                        <p class="card-text">Elegant women's watch with a stylish design and a comfortable fit for everyday wear.</p>
+                        <h5>₹999</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="99999">
+                    <img class="card-img-top" src="images/cam.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Cam</h5>
+                        <p class="card-text">High-quality Sony camera with sharp image clarity and excellent performance.</p>
+                        <h5>₹99999</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="4999">
+                    <img class="card-img-top" src="images/buds.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Buds</h5>
+                        <p class="card-text">Wireless earbuds with clear sound quality and long-lasting battery life.</p>
+                        <h5>₹4999</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="99999">
+                    <img class="card-img-top" src="images/fridge.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Fridge</h5>
+                        <p class="card-text">Double-door fridge with spacious storage and fast cooling..</p>
+                        <h5>₹99999</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="fashion" data-price="1599">
+                    <img class="card-img-top" src="images/glasses.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Sun glasses</h5>
+                        <p class="card-text">Stylish sunglasses with UV protection and a comfortable fit.</p>
+                        <h5>₹1599</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="2999">
+                    <img class="card-img-top" src="images/headphones.jpg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Head phones</h5>
+                        <p class="card-text">Headphones with clear sound and comfortable design.</p>
+                        <h5>₹2999</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="fashion" data-price="2000">
+                    <img class="card-img-top" src="images/heels.jpg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Heels</h5>
+                        <p class="card-text">Stylish heels with an elegant design and comfortable fit.</p>
+                        <h5>₹2000</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="3999">
+                    <img class="card-img-top" src="images/hphones.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Sony Head phones</h5>
+                        <p class="card-text">Sony headphones with premium sound quality and comfortable fit.</p>
+                        <h5>₹3999</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="mobiles" data-price="59999">
+                    <img class="card-img-top" src="images/iiphone.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">iphone 16 pro</h5>
+                        <p class="card-text">Premium iPhone with a stunning camera and elegant design.</p>
+                        <h5>₹59999</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="fashion" data-price="19999">
+                    <img class="card-img-top" src="images/jwell.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Women jwellery</h5>
+                        <p class="card-text">Elegant women's jewellery with a beautiful design and stylish look.</p>
+                        <h5>₹19999</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="89999">
+                    <img class="card-img-top" src="images/lenovo.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Lenovo laptop</h5>
+                        <p class="card-text">Laptop with fast performance and lightweight design.</p>
+                        <h5>₹89999</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="95999">
+                    <img class="card-img-top" src="images/lgtv.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Oled smart tv</h5>
+                        <p class="card-text">OLED Smart TV with stunning picture quality and vibrant colors.</p>
+                        <h5>₹95999</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="fashion" data-price="2100">
+                    <img class="card-img-top" src="images/Menshoe.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Men shoe</h5>
+                        <p class="card-text">Stylish men's shoes with a comfortable fit and durable design.</p>
+                        <h5>₹2100</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="fashion" data-price="69501">
+                    <img class="card-img-top" src="images/ring.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Wedding ring</h5>
+                        <p class="card-text">Elegant wedding ring with a beautiful design and lasting shine.</p>
+                        <h5>₹69501</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="300000">
+                    <img class="card-img-top" src="images/royal.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Royal Enfield</h5>
+                        <p class="card-text">Royal Enfield with a powerful engine and classic design.</p>
+                        <h5>₹300000</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="fashion" data-price="695">
+                    <img class="card-img-top" src="images/wallet.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Wallet</h5>
+                        <p class="card-text">Stylish wallet with a compact design and ample storage.</p>
+                        <h5>₹695</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="fashion" data-price="3600">
+                    <img class="card-img-top" src="images/trollybag.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Trolly bag</h5>
+                        <p class="card-text">Spacious trolley bag with smooth wheels and easy portability.</p>
+                        <h5>₹3600</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="41000">
+                    <img class="card-img-top" src="images/washingmachine.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Washing machine</h5>
+                        <p class="card-text">Washing machine with powerful cleaning and efficient performance.</p>
+                        <h5>₹41000</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+            
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="7100">
+                    <img class="card-img-top" src="images/sound.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Sound bar</h5>
+                        <p class="card-text">Sound bar with clear audio and powerful bass.</p>
+                        <h5>₹7100</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="electronics" data-price="2400">
+                    <img class="card-img-top" src="images/smartwatch.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Smart watch</h5>
+                        <p class="card-text">Smart watch with fitness tracking and useful everyday features.</p>
+                        <h5>₹2400</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="furniture" data-price="57000">
+                    <img class="card-img-top" src="images/Furniture.jpg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Sofa</h5>
+                        <p class="card-text">Comfortable two seater sofa with classy look.</p>
+                        <h5>₹57000</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="fashion" data-price="2600">
+                    <img class="card-img-top" src="images/saree.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Saree</h5>
+                        <p class="card-text">Beautiful saree with an elegant design and traditional style.</p>
+                        <h5>₹2600</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+             <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100" data-category="fashion" data-price="5500">
+                    <img class="card-img-top" src="images/shirt.jpeg" alt="">
+                    <button class="wishlist-heart" onclick="addStaticToWishlist(this)"><i class="bi bi-heart"></i></button>
+                    <div class="card-body">
+                        <h5 class="card-title">Men suit</h5>
+                        <p class="card-text">Men's suit with a classy design and perfect fit.</p>
+                        <h5>₹5500</h5>
+                        <button class="btn btn-primary w-100 mb-2" onclick="addStaticToCart(this)">Add to Cart</button>
+                        <button class="btn btn-outline-success w-100" onclick="addStaticToCart(this)">Buy Now</button>
+                    </div>
+                </div>
+             </div>
+         </div>
+    
+
+    </div>
+    <script src="products.js"></script>
+
+    
+</body>
+</html>

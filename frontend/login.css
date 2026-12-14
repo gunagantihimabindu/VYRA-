@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+/* Login Card */
+.login-card {
+    width: 70%;
+    max-width: 350px;
+    border: none;
+    border-radius: 15px;
+}
+
+
+/* Phone Input */
+.phone-field {
+    position: relative;
+    margin-top: 25px;
+    width: 100%;
+}
+
+.phone-field label {
+    position: absolute;
+    top: -12px;
+    left: 15px;
+    background-color: white;
+    padding: 0 8px;
+    color: #888;
+    font-size: 16px;
+    z-index: 1;
+}
+
+.phone-input {
+    display: flex;
+    align-items: center;
+    border: 2px solid #65ad91;
+    border-radius: 7px;
+    padding: 15px 20px;
+    height: 60px;
+    width: 100%;
+}
+
+.phone-input span {
+    font-size: 20px;
+    margin-right: 12px;
+}
+
+.phone-input input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 18px;
+    background: transparent;
+}
+
+.phone-input:focus-within {
+    border-color: #198754;
+}
+
+/* Get OTP Button */
+#sendOtpBtn,
+#verifyOtpBtn {
+    height: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+/* OTP Section */
+.otp-section {
+    width: 100%;
+}
+
+.otp-section h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.otp-phone {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+#editPhone {
+    border: none;
+    background: transparent;
+    color: #198754;
+    cursor: pointer;
+}
+
+/* Six OTP Boxes */
+.otp-boxes {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.otp-digit {
+    width: 48px;
+    height: 55px;
+    border: 2px solid #65ad91;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    outline: none;
+}
+
+.otp-digit:focus {
+    border-color: #198754;
+}
+
+/* Resend OTP */
+.resend-text {
+    color: #777;
+    font-size: 15px;
+}
+
+#timer {
+    color: #198754;
+}
+
+#resendOtpBtn {
+    text-decoration: none;
+}
+
+#resendOtpBtn:disabled {
+    color: #999;
+    cursor: not-allowed;
+}
+
+@media (max-width: 400px) {
+    .otp-boxes {
+        gap: 5px;
+    }
+
+    .otp-digit {
+        width: 42px;
+        height: 50px;
+    }
+}
